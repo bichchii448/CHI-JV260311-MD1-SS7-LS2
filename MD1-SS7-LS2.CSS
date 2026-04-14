@@ -1,0 +1,18 @@
+.parent {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content: space-evenly;
+    background-color: aquamarine;
+    gap: 20px;
+}
+.child {
+    background-color: blue;
+    text-align: center;
+    width: 80px;
+    height: 80px;
+    border-radius: 10px;
+    text-align: center;
+
+}
